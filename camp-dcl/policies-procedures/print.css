@@ -1,0 +1,168 @@
+/* Camp DCL Policies & Procedures: print-only stylesheet.
+   Assumes the site's logo is an existing image/link in the site header.
+   Verify the logo selector against the live DOM before deployment. */
+@media print {
+  @page {
+    size: letter portrait;
+    margin: 0.65in 0.7in;
+  }
+  html, body {
+    width: auto !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+    color: #171717 !important;
+    font: 10.5pt/1.45 Arial, Helvetica, sans-serif !important;
+  }
+  *, *::before, *::after {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  /* Remove interface chrome. The header is hidden visually, while the logo is restored below. */
+  header, footer, nav, aside, .site-header, .site-footer, #masthead, #colophon, .main-navigation, .primary-navigation, .mobile-navigation, .breadcrumbs, .breadcrumb, .sidebar, .widget-area, .search-form, .menu-toggle, .social-links, .social-icons, .share-buttons, .wp-block-buttons, .no-print, [aria-label="Primary navigation"] {
+    display: none !important;
+  }
+  /* Restore the site's EXISTING logo from the header, without printing navigation.
+     This works when the logo is inside one of the standard header containers. */
+  body {
+    position: relative !important;
+  }
+  header:has(.custom-logo), header:has(.site-logo), header:has(.custom-logo-link), .site-header:has(.custom-logo), .site-header:has(.site-logo), #masthead:has(.custom-logo), #masthead:has(.site-logo) {
+    display: block !important;
+    position: static !important;
+    height: 0 !important;
+    min-height: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: 0 !important;
+    background: transparent !important;
+  }
+  header:has(.custom-logo) *, header:has(.site-logo) *, header:has(.custom-logo-link) *, .site-header:has(.custom-logo) *, .site-header:has(.site-logo) *, #masthead:has(.custom-logo) *, #masthead:has(.site-logo) * {
+    visibility: hidden !important;
+  }
+  :is(header, .site-header, #masthead) :is(.custom-logo-link, .site-logo, .custom-logo), :is(header, .site-header, #masthead) :is(.custom-logo-link, .site-logo, .custom-logo) * {
+    visibility: visible !important;
+  }
+  :is(header, .site-header, #masthead) :is(.custom-logo-link, .site-logo):has(img) {
+    display: block !important;
+    position: absolute !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 1.65in !important;
+    height: 0.62in !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  :is(header, .site-header, #masthead) :is(.custom-logo, .site-logo img, .custom-logo-link img) {
+    display: block !important;
+    width: auto !important;
+    max-width: 1.65in !important;
+    max-height: 0.62in !important;
+    height: auto !important;
+    object-fit: contain !important;
+  }
+  /* Reserve room for the logo on page one. */
+  main, #main, .site-main, .content-area, article, .entry-content, .wp-site-blocks, .container, .wrapper {
+    max-width: none !important;
+  }
+  main, #main, .site-main {
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  main:first-of-type, #main:first-of-type, .site-main:first-of-type {
+    padding-top: 0.82in !important;
+  }
+  .row, .columns, .grid, .wp-block-columns {
+    display: block !important;
+  }
+  .col, [class*="col-"], .wp-block-column {
+    width: 100% !important;
+    max-width: 100% !important;
+    float: none !important;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    color: #111 !important;
+    line-height: 1.2 !important;
+    break-after: avoid-page;
+    page-break-after: avoid;
+  }
+  h1 {
+    font-size: 19pt !important;
+    margin: 0 0 13pt !important;
+  }
+  h2 {
+    font-size: 14pt !important;
+    margin: 17pt 0 7pt !important;
+  }
+  h3 {
+    font-size: 12pt !important;
+    margin: 13pt 0 5pt !important;
+  }
+  h4, h5, h6 {
+    font-size: 10.5pt !important;
+    margin: 11pt 0 4pt !important;
+  }
+  p, ul, ol {
+    margin: 0 0 9pt !important;
+  }
+  ul, ol {
+    padding-left: 1.3em !important;
+  }
+  li {
+    margin-bottom: 3pt !important;
+  }
+  p, li {
+    orphans: 3;
+    widows: 3;
+  }
+  img, svg, table, blockquote, figure {
+    max-width: 100% !important;
+    break-inside: avoid-page;
+    page-break-inside: avoid;
+  }
+  img {
+    height: auto !important;
+  }
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    font-size: 9.5pt !important;
+  }
+  th, td {
+    border: 1px solid #aaa !important;
+    padding: 5pt 7pt !important;
+    text-align: left;
+  }
+  thead {
+    display: table-header-group;
+  }
+  tr {
+    break-inside: avoid-page;
+  }
+  a, a:visited {
+    color: #111 !important;
+    text-decoration: underline;
+  }
+  a[href]::after {
+    content: none !important;
+  }
+  button, input, select, textarea, video, iframe {
+    display: none !important;
+  }
+  .accordion-content, .accordion-panel, .collapse, .collapsed-content, details > *, details:not([open]) > * {
+    display: block !important;
+    visibility: visible !important;
+  }
+  .accordion-content, .accordion-panel, .collapse {
+    height: auto !important;
+    max-height: none !important;
+    overflow: visible !important;
+  }
+  details summary {
+    font-weight: bold;
+  }
+  .page-break {
+    break-before: page;
+  }
+}
