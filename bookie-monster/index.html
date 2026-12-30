@@ -126,6 +126,9 @@ h1.page-heading {
     display: flex;
     flex-direction: column;
 }
+.book-drop {
+    padding: 10px 0 20px;
+}
 .monster-container {
     padding: 0 15px;
 }
@@ -141,24 +144,24 @@ h1.page-heading {
     padding: 8px 0 0;
 }
 .box-wrapper {
-	max-width: 1920px;
-	margin: 0 auto !important;
-	display: flex;
-	flex-wrap: wrap;
-	align-content: center;
-	justify-content: center;
-	padding: 0 0 20px;
+    max-width: 1290px;
+    margin: 0 auto !important;
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    justify-content: center;
+    padding: 0 0 20px;
 }
 .monster-image {
-    padding: 30px 15px 10px;
-    background: linear-gradient(to bottom, #fff 30%, #ddd 100%);
+    padding: 15px 15px 25px;
+    background: linear-gradient(to bottom, #fff 75%, #ddd 100%);
+    border-radius: 4px;
 }
 .h6.monster-name {
     text-align: center;
     text-transform: uppercase;
     color: #333;
-    margin: 6px 0 0;
-    font-weight: 600;
+    margin: 10px 0 0;
 }
 .contact-wrapper {
     margin: 0 auto !important;
@@ -175,13 +178,6 @@ h1.page-heading {
     margin-left: 0 !important;
     margin-top: 30px !important;
     text-transform: uppercase;
-}
-
-@media (max-width: 1700px) {
-.box-wrapper {
-    max-width: 1290px;
-    margin: 0 auto !important;
-}
 }
 </style>
 <!-- InstanceEndEditable -->
@@ -394,6 +390,7 @@ h1.page-heading {
           <h2 class="page-subheading">Donec a luctus lorem. Vestibulum ac erat quis risus hendrerit vestibulum.</h2>
         </div>
         <div class="max-width-80">
+          <div class="book-drop"><img class="img-responsive image-center" src="book-drop.webp" alt="Book Return"></div>
           <div>Praesent consequat eros ut arcu commodo sollicitudin. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Curabitur at est et risus vestibulum pharetra. Nulla sed orci risus, vel volutpat dui. Integer ac lacus vitae neque pulvinar scelerisque.</div>
         </div>
       </div>
@@ -421,7 +418,7 @@ h1.page-heading {
                     <li class="form-line" data-type="control_textbox" id="id_15">
                       <label class="form-label form-label-top form-label-auto" id="label_15" for="input_15"><!--Castle Pines:--></label>
                       <div id="cid_15" class="form-input-wide">
-                        <input type="text" id="input_15" name="q15_castlePines" data-type="input-textbox" class="form-textbox" data-defaultvalue="" size="20" data-component="textbox" aria-labelledby="label_15" value="" />
+                        <input type="text" id="input_15" name="q15_castlePines" data-type="input-textbox" class="form-textbox" data-defaultvalue="" size="20" data-component="textbox" aria-labelledby="label_15" value="" placeholder="e.g. Trisha Yearwood"/>
                       </div>
                     </li>
                     <div class="monster-content">Rumor has it this glam drama queen once turned down a starring role because the wardrobe wasn’t fabulous enough. A fan of Oscar Wilde, elegant period dramas, and the occasional scandalous romance novel, she is equal parts high society and guilty pleasure. This monster gobbles good eats and good reads, and loves being the center of attention. Naturally.</div>
@@ -434,7 +431,7 @@ h1.page-heading {
                     <li class="form-line" data-type="control_textbox" id="id_16">
                       <label class="form-label form-label-top form-label-auto" id="label_16" for="input_16"><!--Castle Rock:--></label>
                       <div id="cid_16" class="form-input-wide">
-                        <input type="text" id="input_16" name="q16_castleRock" data-type="input-textbox" class="form-textbox" data-defaultvalue="" size="20" data-component="textbox" aria-labelledby="label_16" value="" />
+                        <input type="text" id="input_16" name="q16_castleRock" data-type="input-textbox" class="form-textbox" data-defaultvalue="" size="20" data-component="textbox" aria-labelledby="label_16" value="" placeholder="e.g. Linda's Friend Becky"/>
                       </div>
                     </li>
                     <div class="monster-content">Some monsters crawl, but this one prefers to fly&mdash;or swim! Born with a head for heights and a heart made for adventure, this monster is always dreaming up the next big journey. A lover of action-packed stories, epic quests, and happy endings, she wears her heart on her sleeve. But beware: The emotions are big and running high!</div>
@@ -447,7 +444,7 @@ h1.page-heading {
                     <li class="form-line" data-type="control_textbox" id="id_17">
                       <label class="form-label form-label-top form-label-auto" id="label_17" for="input_17"><!--Highlands Ranch--></label>
                       <div id="cid_17" class="form-input-wide">
-                        <input type="text" id="input_17" name="q17_highlandsRanch" data-type="input-textbox" class="form-textbox" data-defaultvalue="" size="20" data-component="textbox" aria-labelledby="label_17" value="" />
+                        <input type="text" id="input_17" name="q17_highlandsRanch" data-type="input-textbox" class="form-textbox" data-defaultvalue="" size="20" data-component="textbox" aria-labelledby="label_17" value="" placeholder="e.g. Carrot Top"/>
                       </div>
                     </li>
                     <div class="monster-content">This spirited monster has never met a game he didn’t want to play&mdash;or a situation he couldn’t get overly excited about. Known for big reactions, enthusiastic celebrations, and the occasional dramatic meltdown, he is always in the middle of something. One thing is for sure: life is never boring around this wild card!</div>
@@ -460,7 +457,7 @@ h1.page-heading {
                     <li class="form-line" data-type="control_textbox" id="id_18">
                       <label class="form-label form-label-top form-label-auto" id="label_18" for="input_18"><!--Lone Tree--></label>
                       <div id="cid_18" class="form-input-wide">
-                        <input type="text" id="input_18" name="q18_loneTree" data-type="input-textbox" class="form-textbox" data-defaultvalue="" size="20" data-component="textbox" aria-labelledby="label_18" value="" />
+                        <input type="text" id="input_18" name="q18_loneTree" data-type="input-textbox" class="form-textbox" data-defaultvalue="" size="20" data-component="textbox" aria-labelledby="label_18" value="" placeholder="e.g. Moist Allen"/>
                       </div>
                     </li>
                     <div class="monster-content">Nobody quite knows where this lovable oddball came from, but there’s a good chance he followed his nose to a nearby snack. He’ll eat just about anything, leave a little drool wherever he goes, and isn’t exactly known for his reading habits. But picture books are worth stopping for! And every once in a while, this monster will surprise you with a nugget of wisdom you didn’t see coming.</div>
@@ -473,7 +470,7 @@ h1.page-heading {
                     <li class="form-line" data-type="control_textbox" id="id_19">
                       <label class="form-label form-label-top form-label-auto" id="label_19" for="input_19"><!--Parker:--></label>
                       <div id="cid_19" class="form-input-wide">
-                        <input type="text" id="input_19" name="q19_parker" data-type="input-textbox" class="form-textbox" data-defaultvalue="" size="20" data-component="textbox" aria-labelledby="label_19" value="" />
+                        <input type="text" id="input_19" name="q19_parker" data-type="input-textbox" class="form-textbox" data-defaultvalue="" size="20" data-component="textbox" aria-labelledby="label_19" value="" placeholder="e.g. Bookdrop Bobby"/>
                       </div>
                     </li>
                     <div class="monster-content">You might find this green giant tucked away with a stack of books pondering Greek mythology, poetry, or nonfiction facts. Not much for small talk (or big meals), this quiet thinker believes there’s always something new to learn. But if you interrupt a particularly good reading session, you might get a philosophical lecture.</div>
