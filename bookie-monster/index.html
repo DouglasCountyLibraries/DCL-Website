@@ -106,6 +106,12 @@ JotForm.paymentExtrasOnTheFly([{"name":"submit","qid":"2","text":"SEND","type":"
 <link type="text/css" rel="stylesheet" href="https://cdn.jotfor.ms/themes/CSS/5d38b3ff1cf36d3d75508561.css?v=4.1.14054"/>
 <link type="text/css" rel="stylesheet" href="https://cdn.jotfor.ms/s/static/0965dd5da8b/css/styles/payment/payment_feature.css?4.1.14054" />
 <style>
+h1.page-heading {
+	font-size: 3rem;
+	text-transform: uppercase;
+	margin: 0 0 10px;
+	line-height: .9;
+}
 .form-all {
     width: 100%!important;
     margin: 0 auto;
@@ -121,27 +127,41 @@ JotForm.paymentExtrasOnTheFly([{"name":"submit","qid":"2","text":"SEND","type":"
     flex-direction: column;
 }
 .monster-container {
-    max-width: 1920px;
 
-    margin: 0 auto;
     padding: 0 15px;
 }
 .monster-box {
-    max-width: 325px;
-    min-width: 300px;
-    margin: 15px !important;
+	display: flex;
+	flex-direction: column;
+	flex: 1;
+	min-width: 300px;
+	margin: 15px !important;
+	max-width: 385px;
+}
+    .monster-content {
+    padding: 8px 0 0;
+}
+.box-wrapper {
+    max-width: 2200px;
+	margin: 0 auto !important;
+	display: flex;
+	flex-wrap: wrap;
+	align-content: center;
+	justify-content: center;
 }
 .monster-image {
     padding: 30px 15px 10px;
     background: linear-gradient(to bottom, #fff 30%, #ddd 100%);
 }
-.box-wrapper {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
+.h6.monster-name {
+    text-align: center;
+    text-transform: uppercase;
+    color: #333;
+    margin: 6px 0 0;
+    font-weight: 600;
 }
-.contact-wrapper {
 
+.contact-wrapper {
     margin: 0 auto !important;
     display: flex;
     justify-content: center;
@@ -149,6 +169,17 @@ JotForm.paymentExtrasOnTheFly([{"name":"submit","qid":"2","text":"SEND","type":"
     max-width: 500px;
     width: 100%;
 }
+.form-line[data-type="control_phone"] .form-input-wide > .form-sub-label-container {
+    width: 100%;
+}
+    @media (max-width: 1700px) {
+        .box-wrapper {
+	max-width: 1290px;
+	margin: 0 auto !important;
+
+}
+    }
+
 </style>
 <!-- InstanceEndEditable -->
 </head>
@@ -352,9 +383,9 @@ JotForm.paymentExtrasOnTheFly([{"name":"submit","qid":"2","text":"SEND","type":"
       <div id="general-alert" style="display:none;"></div>
     </div>
     <!-- InstanceBeginEditable name="Content" -->
-    <div class="row padding-bottom-30 border-top">
-      <div class="container text-center">
-        <h1 class="page-heading">Name That Monster!</h1>
+    <div class="row padding-bottom-20 padding-top-30 border-top">
+      <div class="container text-center"><div class="h2 no-margin text-uppercase">Name That</div>
+        <h1 class="page-heading no-margin-top">Monster!</h1>
         <div class="max-width-80">
           <h2 class="page-subheading">Donec a luctus lorem. Vestibulum ac erat quis risus hendrerit vestibulum.</h2>
         </div>
@@ -382,12 +413,14 @@ JotForm.paymentExtrasOnTheFly([{"name":"submit","qid":"2","text":"SEND","type":"
                   <!-- monster box begins -->
                   <div class="monster-box">
                     <div class="monster-image"><img class="img-responsive" src="cp.webp" alt=""></div>
+                    <div class="h6 monster-name">Name this Monster!</div>
                     <li class="form-line" data-type="control_textbox" id="id_15">
                       <label class="form-label form-label-top form-label-auto" id="label_15" for="input_15"><!--Castle Pines:--></label>
                       <div id="cid_15" class="form-input-wide">
                         <input type="text" id="input_15" name="q15_castlePines" data-type="input-textbox" class="form-textbox" data-defaultvalue="" size="20" data-component="textbox" aria-labelledby="label_15" value="" />
                       </div>
                     </li>
+                    <div class="monster-content">Rumor has it this glam drama queen once turned down a starring role because the wardrobe wasn’t fabulous enough. A fan of Oscar Wilde, elegant period dramas, and the occasional scandalous romance novel, she is equal parts high society and guilty pleasure. This monster gobbles good eats and good reads, and loves being the center of attention. Naturally.</div>
                   </div>
                   <!-- monster box ends --> 
                   <!-- monster box begins -->
